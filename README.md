@@ -92,7 +92,3 @@ Built with the **Arduino framework** for ESP32 using:
   - Direct doctor–patient communication for prescription updates and clarifications.
 
 ---
-
-  - Harshithaa Shinde S (`1DS25ET043`)
-  - Hasini Gupta PS (`1DS25ET044`)
-  - Ishitha (`1DS25ET048`)
